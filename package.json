@@ -1,0 +1,8 @@
+{
+  "name": "live-trader",
+  "version": "1.0.0",
+  "main": "live_trader.js",
+  "scripts": {
+    "start": "node live_trader.js"
+  }
+}
