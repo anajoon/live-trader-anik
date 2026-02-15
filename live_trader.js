@@ -1,1 +1,1 @@
-console.log("Hello from Railway!"); 
+console.log("Hello from Railway!");
